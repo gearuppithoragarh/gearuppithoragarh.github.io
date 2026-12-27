@@ -1,0 +1,1 @@
+export default [['Workshop services',['General Bike Servicing','Engine Repair & Maintenance','Brake & Clutch Work','Electrical Repairs','Bike Inspection','Spare Parts Replacement','Motorcycle Maintenance','Custom Radium Sticker Work']]];
